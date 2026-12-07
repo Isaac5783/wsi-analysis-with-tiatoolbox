@@ -5,4 +5,4 @@ __pycache__/
 
 # TIAToolbox inference outputs
 notebooks/output/
-results/hovernet/
+
