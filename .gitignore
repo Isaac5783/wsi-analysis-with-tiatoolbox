@@ -2,3 +2,7 @@
 __pycache__/
 .ipynb_checkpoints/
 .DS_Store
+
+# TIAToolbox inference outputs
+notebooks/output/
+results/hovernet/
